@@ -10,5 +10,7 @@ Install dependencies...
 sudo ln -s /usr/lib/i386-linux-gnu/libz.so /usr/lib/                               
 sudo ln -s /usr/lib/i386-linux-gnu/libjpeg.so /usr/lib/    `                        
                                                                                    
-Create virtualenv...                                                               
-`virtualenv spacescout`                                                              
+Create and activate virtualenv...                                                               
+`virtualenv spacescout`
+`cd spacescout`
+`source bin/activate`                                                             
