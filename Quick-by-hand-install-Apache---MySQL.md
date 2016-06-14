@@ -8,9 +8,13 @@ Install dependencies...
                                                                                    
 `sudo ln -s /usr/lib/i386-linux-gnu/libfreetype.so /usr/lib/                        
 sudo ln -s /usr/lib/i386-linux-gnu/libz.so /usr/lib/                               
-sudo ln -s /usr/lib/i386-linux-gnu/libjpeg.so /usr/lib/    `                        
+sudo ln -s /usr/lib/i386-linux-gnu/libjpeg.so /usr/lib/   `                        
                                                                                    
 Create and activate virtualenv...                                                               
-`virtualenv spacescout`
-`cd spacescout`
-`source bin/activate`                                                             
+`virtualenv spacescout
+cd spacescout
+source bin/activate`                                                             
+
+Install the django apps...
+`pip install git+https://github.com/uw-it-aca/spotseeker_server.git@master#egg=spotseeker_server
+pip install git+https://github.com/uw-it-aca/spacescout_web.git@master#egg=spacescout_web`
