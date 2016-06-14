@@ -21,3 +21,5 @@ pip install git+https://github.com/uw-it-aca/spacescout_web.git@master#egg=space
 
 Start your django project...
 django-admin.py startproject spacescout
+
+cd spacescout/spacescout/
