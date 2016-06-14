@@ -16,8 +16,8 @@ cd spacescout
 source bin/activate`                                                             
 
 Install the django apps...
-`pip install git+https://github.com/uw-it-aca/spotseeker_server.git@master#egg=spotseeker_server
-pip install git+https://github.com/uw-it-aca/spacescout_web.git@master#egg=spacescout_web`
+`pip install -e git+https://github.com/uw-it-aca/spotseeker_server.git@master#egg=spotseeker_server
+pip install -e git+https://github.com/uw-it-aca/spacescout_web.git@master#egg=spacescout_web`
 
 Start your django project...
 django-admin.py startproject spacescout
@@ -37,3 +37,6 @@ Set TIME_ZONE to your desired time zone.
 In INSTALLED_APPS, add : 
     'spotseeker_server', 
     'spacescout_web',
+
+cd .. 
+python manage.py syncdb
