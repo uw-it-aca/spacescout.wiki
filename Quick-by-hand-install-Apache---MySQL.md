@@ -23,3 +23,6 @@ Start your django project...
 django-admin.py startproject spacescout
 
 cd spacescout/spacescout/
+
+Run the django dev server...
+    ./manage.py rumserver 0:8000
