@@ -18,3 +18,6 @@ source bin/activate`
 Install the django apps...
 `pip install git+https://github.com/uw-it-aca/spotseeker_server.git@master#egg=spotseeker_server
 pip install git+https://github.com/uw-it-aca/spacescout_web.git@master#egg=spacescout_web`
+
+Start your django project...
+django-admin.py startproject spacescout
