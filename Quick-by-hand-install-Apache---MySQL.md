@@ -26,3 +26,6 @@ cd spacescout/spacescout/
 
 Run the django dev server...
     ./manage.py rumserver 0:8000
+
+Edit the settings.py 
+    vim settings.py
