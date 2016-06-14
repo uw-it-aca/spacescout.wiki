@@ -29,3 +29,11 @@ Run the django dev server...
 
 Edit the settings.py 
     vim settings.py
+
+In DATABASES, change ENGINE to django.db.backends.sqlite3
+
+Set TIME_ZONE to your desired time zone.
+
+In INSTALLED_APPS, add : 
+    'spotseeker_server', 
+    'spacescout_web',
