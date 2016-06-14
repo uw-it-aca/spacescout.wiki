@@ -35,6 +35,7 @@ In DATABASES, change ENGINE to django.db.backends.sqlite3
 Set TIME_ZONE to your desired time zone.
 
 In INSTALLED_APPS, add : 
+
     'spotseeker_server', 
     'spacescout_web',
 
