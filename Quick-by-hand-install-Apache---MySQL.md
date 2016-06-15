@@ -43,6 +43,7 @@ In MIDDLEWARE_CLASSES, add:
 In INSTALLED_APPS, add : 
 
     'django.contrib.admin',
+    'templatetag_handlebars',
     'oauth_provider',
     'spotseeker_server', 
     'spacescout_web',
