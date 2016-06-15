@@ -37,6 +37,7 @@ Set TIME_ZONE to your desired time zone.
 
 In INSTALLED_APPS, add : 
 
+    'django.contrib.admin',
     'oauth_provider',
     'spotseeker_server', 
     'spacescout_web',
@@ -45,6 +46,24 @@ In INSTALLED_APPS, add :
     cd .. 
     python manage.py syncdb
     python manage.py migrate
+
+Copy the following into your spacescout/urls.py:
+
+    from django.conf.urls import patterns, include, url 
+    from oauth_provider.views import request_token, user_authorization, access_token
+    from django.views.decorators.cache import never_cache
+
+    from django.contrib import admin
+    admin.autodiscover()
+    urlpatterns = patterns('',
+        url(r'^api/', include('spotseeker_server.urls')),
+        url(r'^admin', include('spacescout_admin.urls')),
+        url(r'^oauth/request_token/$',    never_cache(request_token),      name='oauth_request_token'),
+        url(r'^oauth/authorize/$',        never_cache(user_authorization), name='oauth_user_authorization'),
+        url(r'^oauth/access_token/$',     never_cache(access_token),       name='oauth_access_token'),
+        (r'^django_admin/', include(admin.site.urls)),
+        url(r'^', include('spacescout_web.urls')),
+    )   
 
 Run the django dev server...
     ./manage.py rumserver 0:8000
