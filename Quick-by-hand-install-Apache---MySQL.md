@@ -20,6 +20,7 @@ Install the django apps...
 
     pip install -e git+https://github.com/uw-it-aca/spotseeker_server.git@master#egg=spotseeker_server
     pip install -e git+https://github.com/uw-it-aca/spacescout_web.git@master#egg=spacescout_web
+    pip install django-appconf
 
 Start your django project...
 
@@ -45,6 +46,7 @@ In INSTALLED_APPS, add :
     'django.contrib.admin',
     'templatetag_handlebars',
     'oauth_provider',
+    'compressor',
     'spotseeker_server', 
     'spacescout_web',
     'south',
