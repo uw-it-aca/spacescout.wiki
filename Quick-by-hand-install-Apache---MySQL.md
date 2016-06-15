@@ -30,18 +30,21 @@ Edit the settings.py
 
     vim settings.py
 
-In DATABASES, change ENGINE to django.db.backends.sqlite3
+In DATABASES, change ENGINE to django.db.backends.sqlite3 and
+change NAME to 'spacescout.db'
 
 Set TIME_ZONE to your desired time zone.
 
 In INSTALLED_APPS, add : 
 
+    'oauth_provider',
     'spotseeker_server', 
     'spacescout_web',
     'south',
 
     cd .. 
     python manage.py syncdb
+    python manage.py migrate
 
 Run the django dev server...
     ./manage.py rumserver 0:8000
