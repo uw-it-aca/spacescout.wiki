@@ -35,6 +35,11 @@ change NAME to 'spacescout.db'
 
 Set TIME_ZONE to your desired time zone.
 
+In MIDDLEWARE_CLASSES, add:
+
+    'mobility.middleware.DetectMobileMiddleware',
+    'mobility.middleware.XMobileMiddleware',
+
 In INSTALLED_APPS, add : 
 
     'django.contrib.admin',
