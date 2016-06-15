@@ -55,6 +55,10 @@ In INSTALLED_APPS, add :
     python manage.py syncdb
     python manage.py migrate
 
+In STATICFILES_FINDERS, add : 
+
+    'compressor.finders.CompressorFinder',
+
 At the end of the file, add
 
     SS_WEB_OAUTH_KEY = ''
