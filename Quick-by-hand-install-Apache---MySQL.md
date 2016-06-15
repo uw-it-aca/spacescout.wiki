@@ -57,6 +57,9 @@ At the end of the file, add
     SS_WEB_OAUTH_KEY = ''
     SS_WEB_OAUTH_SECRET = ''
     SS_LOCATIONS = {}
+    SS_WEB_SERVER_HOST = 'http:localhost:8000'
+    SS_BUILDING_CLUSTERING_ZOOM_LEVELS = [15, 16, 17]
+    SS_DISTANCE_CLUSTERING_RATION = .04
 
 Copy the following into your spacescout/urls.py:
 
