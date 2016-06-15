@@ -56,7 +56,15 @@ At the end of the file, add
 
     SS_WEB_OAUTH_KEY = ''
     SS_WEB_OAUTH_SECRET = ''
-    SS_LOCATIONS = {}
+    SS_LOCATIONS = {
+        'seattle': {
+            'NAME': 'UW Seattle',
+            'CENTER_LATITUDE': '47.655003',
+            'CENTER_LONGITUDE': '-122.306864',
+            'ZOOM_LEVEL': '15',
+        },
+    }
+    SS_DEFAULT_LOCATION = 'seattle''
     SS_WEB_SERVER_HOST = 'http:localhost:8000'
     SS_BUILDING_CLUSTERING_ZOOM_LEVELS = [15, 16, 17]
     SS_DISTANCE_CLUSTERING_RATION = .04
