@@ -76,7 +76,7 @@ At the end of the file, add
     SS_BUILDING_CLUSTERING_ZOOM_LEVELS = [15, 16, 17]
     SS_DISTANCE_CLUSTERING_RATION = .04
     COMPRESS_ENABLES = False
-    COMPRESS_PRECOMPILERS = {}
+    COMPRESS_PRECOMPILERS = ()
 
 Copy the following into your spacescout/urls.py:
 
