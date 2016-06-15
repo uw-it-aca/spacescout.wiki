@@ -47,6 +47,11 @@ In INSTALLED_APPS, add :
     python manage.py syncdb
     python manage.py migrate
 
+At the end of the file, add
+
+    SS_WEB_OAUTH_KEY = ''
+    SS_WEB_OAUTH_SECRET = ''
+
 Copy the following into your spacescout/urls.py:
 
     from django.conf.urls import patterns, include, url 
