@@ -51,7 +51,7 @@ At the end of the file, add
 
     SS_WEB_OAUTH_KEY = ''
     SS_WEB_OAUTH_SECRET = ''
-    SS_LOCATIONS = ''
+    SS_LOCATIONS = {}
 
 Copy the following into your spacescout/urls.py:
 
