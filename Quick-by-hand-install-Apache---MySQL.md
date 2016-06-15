@@ -38,6 +38,7 @@ In INSTALLED_APPS, add :
 
     'spotseeker_server', 
     'spacescout_web',
+    'south',
 
     cd .. 
     python manage.py syncdb
