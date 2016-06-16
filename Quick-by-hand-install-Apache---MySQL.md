@@ -111,7 +111,10 @@ Copy the following into your spacescout/urls.py:
         url(r'^oauth/access_token/$',     never_cache(access_token),       name='oauth_access_token'),
         (r'^django_admin/', include(admin.site.urls)),
         url(r'^', include('spacescout_web.urls')),
-    )   
+    )
+
+Generate some demo spaces...
+    python manage.py create_sample_spots
 
 Run the django dev server...
     ./manage.py rumserver 0:8000
