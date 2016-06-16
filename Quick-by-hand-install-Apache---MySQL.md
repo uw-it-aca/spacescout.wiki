@@ -59,6 +59,23 @@ In STATICFILES_FINDERS, add :
 
     'compressor.finders.CompressorFinder',
 
+Add CONTEXT_PROCESSORS:
+
+    TEMPLATE_CONTEXT_PROCESSORS = (
+        'django.contrib.auth.context_processors.auth',
+        'django.core.context_processors.debug',
+        'django.core.context_processors.i18n',
+        'django.core.context_processors.media',
+        'django.core.context_processors.static',
+        'django.core.context_processors.request',
+        'django.contrib.messages.context_processors.messages',
+        'spacescout_web.context_processors.show_ios_smart_banner',
+        'spacescout_web.context_processors.less_not_compiled',   
+        'spacescout_web.context_processors.is_mobile',
+        'spacescout_web.context_processors.ga_tracking_id',
+        'spacescout_web.context_processors.gmaps_api_key',
+    )
+
 At the end of the file, add
 
     SS_WEB_OAUTH_KEY = ''
