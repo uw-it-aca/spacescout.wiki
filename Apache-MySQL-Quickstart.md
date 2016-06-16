@@ -16,7 +16,7 @@ Create and activate virtualenv...
     cd spacescout
     source bin/activate                                                            
 
-Install the django apps. Be sure to install spotseeker_web first, and spotseeker_server second, otherwise it will not work.
+Install the django apps. Be sure to install spacescout_web first, and spotseeker_server second, otherwise it will not work.
 
     pip install -e git+https://github.com/uw-it-aca/spacescout_web.git@master#egg=spacescout_web
     pip install -e git+https://github.com/uw-it-aca/spotseeker_server.git@master#egg=spotseeker_server
