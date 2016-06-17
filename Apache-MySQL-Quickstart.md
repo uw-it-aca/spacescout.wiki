@@ -1,6 +1,7 @@
 Set locale if needed...  
-                                                          
-    export LC_ALL=C                                                                   
+                                 
+    sudo locale-gen en_US.UTF8     
+    export LC_ALL=en_US.UTF8                                                
                                                                                    
 Install dependencies...
 
