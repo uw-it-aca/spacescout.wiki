@@ -101,7 +101,6 @@ Copy the following into your spacescout/urls.py:
     admin.autodiscover()
     urlpatterns = patterns('',
         url(r'^api/', include('spotseeker_server.urls')),
-        url(r'^admin', include('spacescout_admin.urls')),
         url(r'^oauth/request_token/$',    never_cache(request_token),      name='oauth_request_token'),
         url(r'^oauth/authorize/$',        never_cache(user_authorization), name='oauth_user_authorization'),
         url(r'^oauth/access_token/$',     never_cache(access_token),       name='oauth_access_token'),
