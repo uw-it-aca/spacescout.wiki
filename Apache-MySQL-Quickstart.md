@@ -109,14 +109,14 @@ Copy the following into your spacescout/urls.py:
         url(r'^', include('spacescout_web.urls')),
     )
 
-Generate some demo spaces...
-    python manage.py create_sample_spots
-
 Save your changes and exit, and then sync the database and migrate...
 
     cd .. 
     python manage.py syncdb
     python manage.py migrate
+
+Generate some demo spaces...
+    python manage.py create_sample_spots
 
 Create a consumer for OAuth:
 
