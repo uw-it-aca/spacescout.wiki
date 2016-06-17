@@ -53,21 +53,6 @@ In INSTALLED_APPS, add :
     'spotseeker_server', 
     'south',
 
-Save your changes and exit, and then sync the database and migrate...
-
-    cd .. 
-    python manage.py syncdb
-    python manage.py migrate
-
-Create a consumer for OAuth:
-
-    python manage.py create_consumer
-
-Then, save your key and secret and add them to settings.py under : 
-
-    SS_WEB_OAUTH_KEY = '{{ spacescout_web_oauth_key }}'
-    SS_WEB_OAUTH_SECRET = '{{ spacescout_web_oauth_secret }}'
-
 In STATICFILES_FINDERS, add : 
 
     'compressor.finders.CompressorFinder',
@@ -126,6 +111,21 @@ Copy the following into your spacescout/urls.py:
 
 Generate some demo spaces...
     python manage.py create_sample_spots
+
+Save your changes and exit, and then sync the database and migrate...
+
+    cd .. 
+    python manage.py syncdb
+    python manage.py migrate
+
+Create a consumer for OAuth:
+
+    python manage.py create_consumer
+
+Then, save your key and secret and add them to settings.py under : 
+
+    SS_WEB_OAUTH_KEY = '{{ spacescout_web_oauth_key }}'
+    SS_WEB_OAUTH_SECRET = '{{ spacescout_web_oauth_secret }}'
 
 Run the django dev server...
     ./manage.py rumserver 0:8000
