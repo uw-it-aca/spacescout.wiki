@@ -91,6 +91,7 @@ At the end of the file, add
     COMPRESS_ENABLES = False
     COMPRESS_PRECOMPILERS = ()
     SPOTSEEKER_AUTH_MODULE = 'spotseeker_server.auth.oauth'
+    #SPOTSEEKER_AUTH_MODULE = 'spotseeker_server.auth.all_ok'
 
 Copy the following into your spacescout/urls.py:
 
