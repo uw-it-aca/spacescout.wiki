@@ -85,7 +85,7 @@ At the end of the file, add
         },
     }
     SS_DEFAULT_LOCATION = 'seattle'
-    SS_WEB_SERVER_HOST = 'http:localhost:8000'
+    SS_WEB_SERVER_HOST = 'http://localhost:8000'
     SS_BUILDING_CLUSTERING_ZOOM_LEVELS = [15, 16, 17]
     SS_DISTANCE_CLUSTERING_RATION = .04
     COMPRESS_ENABLES = False
