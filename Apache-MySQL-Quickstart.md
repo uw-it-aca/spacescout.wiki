@@ -49,8 +49,8 @@ In INSTALLED_APPS, add :
     'templatetag_handlebars',
     'oauth_provider',
     'compressor',
-    'spotseeker_server', 
     'spacescout_web',
+    'spotseeker_server', 
     'south',
 
 Save your changes and exit, and then sync the database and migrate...
