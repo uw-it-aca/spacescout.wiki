@@ -4,7 +4,7 @@ Set locale if needed...
                                                                                    
 Install dependencies...
 
-    apt-get install build-essential gcc git-core libjpeg62-dev python-dev python-pip python-setuptools python-virtualenv zlib1g-dev libsasl2-dev libldap2-dev libssl-dev mysql-server libapache2-mod-wsgi
+    apt-get install build-essential gcc git-core libjpeg62-dev python-dev python-pip python-setuptools python-virtualenv zlib1g-dev libsasl2-dev libldap2-dev libssl-dev mysql-server libapache2-mod-wsgi python-mysqldb libmysqlclient-dev
                                                                                    
     sudo ln -s /usr/lib/i386-linux-gnu/libfreetype.so /usr/lib/                        
     sudo ln -s /usr/lib/i386-linux-gnu/libz.so /usr/lib/                               
@@ -22,19 +22,27 @@ Note : spacescout_web must be installed before spotseeker_server due to dependen
 
     pip install -e git+https://github.com/uw-it-aca/spacescout_web.git@master#egg=spacescout_web
     pip install -e git+https://github.com/uw-it-aca/spotseeker_server.git@master#egg=spotseeker_server
-    pip install django-appconf
+    pip install MySQL-python
 
 Start your django project...
 
     django-admin.py startproject spacescout
     cd spacescout/spacescout/
 
+Set up mysql 
+
+    mysql -u root -p {your_password}
+    create database spaces;
+    grant all on spaces.* to 'spacescout'@'localhost' identified by "{your_password}";
+
 Edit the settings.py 
 
     vim settings.py
 
-In DATABASES, change ENGINE to django.db.backends.sqlite3 and
-change NAME to 'spacescout.db'
+In DATABASES, change ENGINE to django.db.backends.mysql and
+change NAME to 'spacescout'
+
+Change PASSWORD to {your_password}
 
 Set TIME_ZONE to your desired time zone.
 
