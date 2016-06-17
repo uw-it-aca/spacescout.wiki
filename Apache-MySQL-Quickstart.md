@@ -53,9 +53,20 @@ In INSTALLED_APPS, add :
     'spacescout_web',
     'south',
 
+Save your changes and exit, and then sync the database and migrate...
+
     cd .. 
     python manage.py syncdb
     python manage.py migrate
+
+Create a consumer for OAuth:
+
+    python manage.py create_consumer
+
+Then, save your key and secret and add them to settings.py under : 
+
+    SS_WEB_OAUTH_KEY = '{{ spacescout_web_oauth_key }}'
+    SS_WEB_OAUTH_SECRET = '{{ spacescout_web_oauth_secret }}'
 
 In STATICFILES_FINDERS, add : 
 
