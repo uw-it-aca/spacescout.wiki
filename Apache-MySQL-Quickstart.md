@@ -90,6 +90,7 @@ At the end of the file, add
     SS_DISTANCE_CLUSTERING_RATION = .04
     COMPRESS_ENABLES = False
     COMPRESS_PRECOMPILERS = ()
+    SPOTSEEKER_AUTH_MODULE = 'spotseeker_server.auth.oauth'
 
 Copy the following into your spacescout/urls.py:
 
