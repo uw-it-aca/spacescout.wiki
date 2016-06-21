@@ -5,7 +5,7 @@ Set locale if needed...
                                                                                    
 Install dependencies...
 
-    apt-get install build-essential gcc git-core libjpeg62-dev python-dev python-pip python-setuptools python-virtualenv zlib1g-dev libsasl2-dev libldap2-dev libssl-dev mysql-server libapache2-mod-wsgi python-mysqldb libmysqlclient-dev
+    sudo apt-get install build-essential gcc git-core libjpeg62-dev python-dev python-pip python-setuptools python-virtualenv zlib1g-dev libsasl2-dev libldap2-dev libssl-dev mysql-server libapache2-mod-wsgi python-mysqldb libmysqlclient-dev
                                                                                    
     sudo ln -s /usr/lib/i386-linux-gnu/libfreetype.so /usr/lib/                        
     sudo ln -s /usr/lib/i386-linux-gnu/libz.so /usr/lib/                               
