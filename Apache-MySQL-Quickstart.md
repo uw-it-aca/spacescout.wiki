@@ -83,7 +83,7 @@ Add CONTEXT_PROCESSORS:
         'spacescout_web.context_processors.gmaps_api_key',
     )
 
-At the end of the file, add
+Add SpaceScout specific settings...
 
     SS_LOCATIONS = {
         'seattle': {
