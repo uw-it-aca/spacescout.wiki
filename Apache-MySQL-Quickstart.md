@@ -129,14 +129,14 @@ Save your changes and exit, and then sync the database and migrate...
 Generate some demo spaces...
     python manage.py create_sample_spots
 
-Create a consumer for OAuth:
+Create a consumer for OAuth **(for the time being, skip this step)**:
 
     python manage.py create_consumer
 
 Then, save your key and secret and add them to settings.py under : 
 
-    SS_WEB_OAUTH_KEY = '{{ spacescout_web_oauth_key }}'
-    SS_WEB_OAUTH_SECRET = '{{ spacescout_web_oauth_secret }}'
+    SS_WEB_OAUTH_KEY = ''
+    SS_WEB_OAUTH_SECRET = ''
 
 Run the django dev server...
     ./manage.py rumserver 0:8000
