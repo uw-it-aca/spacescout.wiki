@@ -140,3 +140,16 @@ Then, save your key and secret and add them to settings.py under :
 
 Run the django dev server...
     ./manage.py rumserver 0:8000
+
+Create apache config in /etc/apache2/sites-available/spacescout.conf:
+
+WSGIScriptAlias / /home/vagrant/spacescout/ssproj/ssproj/wsgi.py
+WSGIPythonPath /home/vagrant/spacescout/ssproj/ssproj
+WSGIPythonPath /home/vagrant/spacescout/ssproj/lib/python2.7/site-packages
+
+    <Directory /home/vagrant/spacescout/ssproj/ssproj>
+    <Files wsgi.py>
+    Order deny,allow
+    Allow from all
+    </Files>
+    </Directory>
