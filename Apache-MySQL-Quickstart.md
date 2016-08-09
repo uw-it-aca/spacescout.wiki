@@ -143,9 +143,9 @@ Run the django dev server...
 
 Create apache config in /etc/apache2/sites-available/spacescout.conf:
 
-WSGIScriptAlias / /home/vagrant/spacescout/ssproj/ssproj/wsgi.py
-WSGIPythonPath /home/vagrant/spacescout/ssproj/ssproj
-WSGIPythonPath /home/vagrant/spacescout/ssproj/lib/python2.7/site-packages
+    WSGIScriptAlias / /home/vagrant/spacescout/ssproj/ssproj/wsgi.py
+    WSGIPythonPath /home/vagrant/spacescout/ssproj/ssproj
+    WSGIPythonPath /home/vagrant/spacescout/ssproj/lib/python2.7/site-packages
 
     <Directory /home/vagrant/spacescout/ssproj/ssproj>
     <Files wsgi.py>
